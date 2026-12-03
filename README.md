@@ -4,6 +4,8 @@
 
 **Fair meeting points for AI — isochrone-based fairness, not naive midpoints.**
 
+**Needs:** Node.js 18+ and an MCP client. The internet for public routing and venue search; no account or API key. Lightning credits only for the hosted endpoint after its free tier.
+
 [![npm](https://img.shields.io/npm/v/rendezvous-mcp)](https://www.npmjs.com/package/rendezvous-mcp)
 [![licence](https://img.shields.io/npm/l/rendezvous-mcp)](https://github.com/forgesworn/rendezvous-mcp/blob/main/LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-native-blue)

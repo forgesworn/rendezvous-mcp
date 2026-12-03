@@ -2,6 +2,8 @@
 
 > When people ask "where should we meet?", naive midpoint calculations ignore roads, traffic, and transport modes — making them unfair. rendezvous-mcp is an MCP server that gives AI agents the ability to find genuinely fair meeting points using real travel times, venue availability, and isochrone-based fairness algorithms.
 
+Needs: Node.js 18+ and an MCP client. The internet for public routing and venue search; no account or API key. Lightning credits only for the hosted endpoint after its free tier.
+
 rendezvous-mcp is for developers building AI agents (Claude, ChatGPT, Cursor, or custom) that need to answer location-based meeting questions. It works out of the box with free public routing and no API keys. For production use, self-host a Valhalla routing engine for unlimited queries or use L402 Lightning micropayments for the hosted endpoint.
 
 Built as a thin MCP wrapper over [rendezvous-kit](https://github.com/forgesworn/rendezvous-kit), the open-source TypeScript library for isochrone intersection and fairness scoring.
