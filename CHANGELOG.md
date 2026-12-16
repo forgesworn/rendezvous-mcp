@@ -1,3 +1,11 @@
+## 1.1.5 (2026-12-16)
+
+### Bug Fixes
+
+- bump ip-address to 10.7.5 (#71) (deps)
+
+
+
 ## [1.1.4](https://github.com/forgesworn/rendezvous-mcp/compare/v1.1.3...v1.1.4) (2026-04-12)
 
 
